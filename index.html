@@ -237,14 +237,14 @@
           <circle class="fg-ring" id="ring" cx="75" cy="75" r="66"/>
         </svg>
         <div class="center">
-          <div class="num">4.8</div>
+          <div class="num">5.0</div>
           <div class="den">OUT OF 5</div>
-          <div class="cap">CIS 705</div>
+          <div class="cap">CIS 560</div>
         </div>
       </div>
     </div>
 
-    <p class="hero-note">Overall effectiveness as a teacher, rated by students in CIS 705 Programming Languages, Fall 2025.</p>
+    <p class="hero-note">Overall effectiveness as a teacher, rated by students in CIS 560 Database System Concepts, Fall 2026. Ranked in the upper ten percent of all rated classes at Kansas State University.</p>
   </header>
 
   <hr class="divider">
@@ -252,9 +252,55 @@
   <div class="section-head"><h2>Student ratings of instruction</h2></div>
   <p class="note">Issued by the Teaching and Learning Center at Kansas State University. All ratings are on a five point scale.</p>
 
-  <!-- CIS 705 -->
+  <!-- CIS 560 -->
   <article class="card featured">
     <span class="ribbon">Top rated</span>
+    <div class="card-head">
+      <span class="code">CIS 560</span>
+      <span class="title">Database System Concepts</span>
+    </div>
+    <p class="meta">Fall 2026 &middot; Teaching assistant to John Keller &middot; Upper ten percent of all rated classes at K-State</p>
+
+    <div class="metrics">
+      <div class="metric">
+        <div class="metric-row"><span class="metric-label">Overall effectiveness as a teacher</span><span class="metric-value">5.0 <span class="max">/ 5</span></span></div>
+        <div class="track"><div class="fill" data-w="100"></div></div>
+      </div>
+      <div class="metric">
+        <div class="metric-row"><span class="metric-label">Increased desire to learn about the subject</span><span class="metric-value">4.8 <span class="max">/ 5</span></span></div>
+        <div class="track"><div class="fill" data-w="96"></div></div>
+      </div>
+      <div class="metric">
+        <div class="metric-row"><span class="metric-label">Amount learned in the course</span><span class="metric-value">4.2 <span class="max">/ 5</span></span></div>
+        <div class="track"><div class="fill" data-w="84"></div></div>
+      </div>
+      <div class="metric">
+        <div class="metric-row"><span class="metric-label">Explained the subject clearly</span><span class="metric-value">5.0 <span class="max">/ 5</span></span></div>
+        <div class="track"><div class="fill" data-w="100"></div></div>
+      </div>
+      <div class="metric">
+        <div class="metric-row"><span class="metric-label">Grading procedures fair and equitable</span><span class="metric-value">5.0 <span class="max">/ 5</span></span></div>
+        <div class="track"><div class="fill" data-w="100"></div></div>
+      </div>
+      <div class="metric">
+        <div class="metric-row"><span class="metric-label">Willingness to help outside of class</span><span class="metric-value">5.0 <span class="max">/ 5</span></span></div>
+        <div class="track"><div class="fill" data-w="100"></div></div>
+      </div>
+    </div>
+
+    <blockquote class="quote">
+      Never needed his office hours, but fast and fair grader. No notes.
+      <cite>Student comment, CIS 560</cite>
+    </blockquote>
+
+    <a class="view" href="CIS%20560.pdf">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/></svg>
+      View the full report
+    </a>
+  </article>
+
+  <!-- CIS 705 -->
+  <article class="card">
     <div class="card-head">
       <span class="code">CIS 705</span>
       <span class="title">Programming Languages</span>
@@ -347,7 +393,7 @@
     var ring = document.getElementById('ring');
     var C = 2 * Math.PI * 66;
     if (ring) { ring.style.strokeDasharray = C; ring.style.strokeDashoffset = C; }
-    function fillRing() { if (ring) ring.style.strokeDashoffset = C * (1 - 4.8 / 5); }
+    function fillRing() { if (ring) ring.style.strokeDashoffset = C * (1 - 5.0 / 5); }
 
     var fills = document.querySelectorAll('.fill');
     function paintAll() { fills.forEach(function (f) { f.style.width = f.dataset.w + '%'; }); }
